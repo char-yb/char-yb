@@ -53,6 +53,8 @@
 | [Spring Modulith](https://github.com/spring-projects/spring-modulith) | [GH-1701](https://github.com/spring-projects/spring-modulith/issues/1701) / [PR #1702](https://github.com/spring-projects/spring-modulith/pull/1702) | Fix JPA event publication delete batching |
 | [Spring Modulith](https://github.com/spring-projects/spring-modulith) | [GH-1703](https://github.com/spring-projects/spring-modulith/issues/1703) / [PR #1704](https://github.com/spring-projects/spring-modulith/pull/1704) | Simplify JPA publication status defaulting (JpaEventPublication) |
 | [Fixture Monkey](https://github.com/naver/fixture-monkey) | [Issue 1282](https://github.com/naver/fixture-monkey/issues/1282) / [PR #1283](https://github.com/naver/fixture-monkey/pull/1283) | Optimize Kotlin primary constructor fixture generation |
+| [Orca](https://github.com/stablyai/orca) | [Issue #52911](https://github.com/stablyai/orca/issues/52911) / [PR #52912](https://github.com/stablyai/orca/pull/52912) | Resize the terminal grid and PTY when the display scale changes after screen unlock |
+| [Orca](https://github.com/stablyai/orca) | [PR #47368](https://github.com/stablyai/orca/pull/47368) | Report a scheduled run as failed immediately when the shell rejects its launch script |
 
 
 <!--
