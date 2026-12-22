@@ -43,12 +43,11 @@
     height="225"
   />
 </a>
-</div>
-
-<div align="center">
+<!-- pokeailday-pet:start -->
 <a href="https://pokeailday.com/#github-pet">
-  <img src="./pokeailday-pet.gif" alt="PokeAIlday에서 키우는 내 대표 펫" width="450" />
+  <img src="./pokeailday-pet.gif" alt="PokeAIlday에서 키우는 내 대표 펫" width="380" />
 </a>
+<!-- pokeailday-pet:end -->
 </div>
 
 ---
