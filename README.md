@@ -1,14 +1,3 @@
-<!-- pokeailday-pet:start -->
-<!-- pokeailday-pet:mac 05b11365-ca27-407a-8af0-2782ca78984c -->
-<div align="center">
-<a href="https://pokeailday.com/#github-pet">
-  <img src="./pokeailday-pet.gif" alt="PokeAIlday에서 키우는 내 대표 펫" width="640" />
-</a>
-</div>
-<!-- pokeailday-pet:end -->
-
-
-
 <!--
 <br/>
  
@@ -52,6 +41,15 @@
     height="225"
   />
 </a>
+
+<!-- pokeailday-pet:start -->
+<!-- pokeailday-pet:mac 05b11365-ca27-407a-8af0-2782ca78984c -->
+<div align="center">
+<a href="https://pokeailday.com/#github-pet">
+  <img src="./pokeailday-pet.gif" alt="PokeAIlday에서 키우는 내 대표 펫" width="380" />
+</a>
+</div>
+<!-- pokeailday-pet:end -->
 
 </div>
 
